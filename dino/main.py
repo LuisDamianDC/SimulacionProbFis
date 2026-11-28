@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Wed Oct 29 09:34:27 2026
+Created on Thu Oct 29 09:34:27 2026
 
 Proyecto: electrosaurio de Google (adaptacion)
 Evitarás placas de cobre y atomos para que Electron no sea absorbido
@@ -219,7 +219,7 @@ while True:
                 guardar_record(estado["high_score"])
             pygame.quit()
             sys.exit()
-        if evento.type == pygame.KEYDOWN: #si se agacha
+        if evento.type == pygame.KEYDOWN: #si se aprieta un boton
             if estado["game_over"] and evento.key == pygame.K_SPACE: #si lo absorben
                 estado = reiniciar_juego(estado["high_score"]) #presiona space y reinicia
             elif not estado["game_over"]: #si no ha sido absorbido

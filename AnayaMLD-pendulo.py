@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Wed Oct 20 07:24:57 2026
+Created on Tue Oct 20 07:24:57 2026
 
 Proyecto: Pendulo simple
 

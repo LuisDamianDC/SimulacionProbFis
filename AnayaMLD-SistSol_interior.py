@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Tue Nov 6 21:24:34 2026
+Created on Fri Nov 6 21:24:34 2026
 Proyecto: Sistema Solar Interior
 
 Simula el Sistema Solar Interior (Mercurio, Venus, Tierra y Marte) haciendo
