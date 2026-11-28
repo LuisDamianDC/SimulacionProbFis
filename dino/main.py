@@ -53,7 +53,7 @@ NOCHE_POLVO = (115, 125, 150)
 
 # Constantes del juego
 SUELO_Y = 320
-GRatomoDAD = 0.8
+GRAVEDAD = 0.8
 
 # Cargar y escalar imágenes
 img_electro= pygame.image.load("img/electro.png").convert_alpha()
@@ -246,7 +246,7 @@ while True:
 
         # Física del electrosaurio
         alto_electro= 25 if estado["agachado"] else 50
-        estado["electro_vel_y"] += GRatomoDAD
+        estado["electro_vel_y"] += GRAVEDAD
         estado["electro_y"] += estado["electro_vel_y"]
 
         if estado["electro_y"] >= SUELO_Y - alto_electro:
@@ -313,7 +313,7 @@ while True:
     for p in estado["particulas"][:]:
         p["x"] += p["vx"]
         p["y"] += p["vy"]
-        p["vy"] += 0.05  # Ligera gratomodad en el polvo
+        p["vy"] += 0.05  # Ligera gravedad en el polvo
         p["vida"] -= 1
         if p["vida"] <= 0:
             estado["particulas"].remove(p)
